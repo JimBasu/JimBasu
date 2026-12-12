@@ -15,7 +15,7 @@ Currently, I am building out hands-on empirical technical projects focusing on S
   * **Phase 2 - Telemetry & Detection (In Progress):** Currently configuring endpoint telemetry via Sysinternals (Sysmon) to establish SIEM ingestion workflows and prepare for baseline attack simulations.
 
 ### 🎓 Education & Certifications
-* **MSc in Cyber Security** (Completed October 2026)
+* **MSc in Cyber Security** Distinction 
 * **BSc in Police Sciences** 
 * **Certification Roadmap:** CompTIA Security+, CySA+, and Microsoft SC-200 (Security Operations Analyst).
 
